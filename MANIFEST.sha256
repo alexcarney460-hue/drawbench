@@ -1,4 +1,4 @@
-# IronSOV DrawBench v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
+# IronSOV DrawBench Suite v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
 e546d034390dfb2e3b346755371eefb9bb07b3d2ed6823875d314dfa797a5cab  public_dev_v1/drawbench_dev_v1.jsonl  (400 Apache-2.0 dev tasks)
 27aefcf6c6c258182fe5f573242e1b439fbe81399d8582bc494378682cb09d35  SEALED_SERVER_LOCKBOX/drawbench_hidden_v1.jsonl  (1060 sealed tasks — never published)
 # Ed25519 Signing Authority Public Key Fingerprint: ed25519:0c740460ca2b6ae6

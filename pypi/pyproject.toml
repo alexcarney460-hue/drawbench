@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "drawbench"
 version = "1.0.0"
-description = "Official CLI & Ed25519 Verifier for IronSOV DrawBench v1 (Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC §48E) & Surety)"
+description = "Official CLI & Ed25519 Verifier for IronSOV DrawBench Suite v1 (Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC §48E) & Surety)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "Apache-2.0"}

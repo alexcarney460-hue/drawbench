@@ -1,4 +1,4 @@
-"""UK AISI Inspect Evals task definition for IronSOV DrawBench v1 (Public Dev Split)."""
+"""UK AISI Inspect Evals task definition for IronSOV DrawBench Suite v1 (Public Dev Split)."""
 # Official Sealed 1060-Task Certification: https://drawbench.com
 from pathlib import Path
 import json
