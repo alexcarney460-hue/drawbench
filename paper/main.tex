@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\title{IronSOV DrawBench v1: Deterministic Execution and Cryptographic Safety Auditing for Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC §48E) & Surety}
+\author{IronSOV DrawBench Certification Authority \\ \texttt{https://drawbench.com}}
+\date{2026-12-06}
+\begin{document}
+\maketitle
+\begin{abstract}
+General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC §48E) & Surety. We introduce \textbf{IronSOV DrawBench v1}, a 2,520-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 400-task Apache-2.0 development split alongside a cryptographically pinned 1060-task sealed server lockbox (\texttt{SHA-256: 27aefcf6c6c258182fe5f573242e1b43...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:0c740460ca2b6ae6}).
+\end{abstract}
+\section{Evaluation Pillars}
+\begin{itemize}
+  \item \textbf{DrawBench-Core (1,120 Tasks)}: AIA G702/G703 SOV retainage, 50-state statutory lien waivers, CSI MEP specs, and Davis-Bacon WH-347.
+  \item \textbf{DrawBench-Solar-EPC (480 Tasks)}: NEC 690 Voc sizing, UL 1741 SB, Rule 21 interconnection, IRC §48E 30%+ ITC, and NTP-to-PTO draws.
+  \item \textbf{DrawBench-Surety-Fintech (400 Tasks)}: WIP overbilling/fade default risk, AIA A312 surety capacity, ACORD 25 CG 20 37, and x402 QuickDraw.
+  \item \textbf{DrawBench-Vision-DocTamper (320 Tasks)}: Scanned G702 BEC wire-diversion defense, altered statutory waivers, forged COIs, and BOL shortages.
+  \item \textbf{DrawBench-Compositional (200 Tasks)}: 5-Gate Multi-Hop Disbursement DAG with exact 3-way supplier joint-check splits.
+\end{itemize}
+\end{document}

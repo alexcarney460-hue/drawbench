@@ -1,0 +1,21 @@
+{
+  "title": "IronSOV DrawBench v1: A Deterministic Execution and Safety Benchmark for Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC \u00a748E) & Surety",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "IronSOV DrawBench Certification Authority"
+    }
+  ],
+  "description": "2520-task deterministic execution and 0.00% CSVR safety benchmark for Commercial Construction Draw, 50-State Lien Waivers, Solar EPC (IRC \u00a748E) & Surety. Sealed lockbox SHA-256: 27aefcf6c6c258182fe5f573242e1b439fbe81399d8582bc494378682cb09d35.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "benchmark",
+    "construction",
+    "solar-epc",
+    "surety",
+    "fintech",
+    "lien-waivers"
+  ]
+}
